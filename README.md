@@ -75,26 +75,18 @@ I'm passionate about exploring the intersection of technology, research, and inn
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<!-- GitHub Stats -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=i-am-brinto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=21600" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=i-am-brinto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<!-- Top Languages -->
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-am-brinto&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
+<br/>
 
-<!-- GitHub Streak -->
-<img width="70%" src="https://streak-stats.demolab.com?user=i-am-brinto&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<!-- Contribution Activity Graph -->
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=i-am-brinto&theme=tokyo-night&hide_border=true&area=true" />
+<!-- Self-hosted GitHub Streak & Contribution Statistics -->
+<img width="70%" src="./profile/streak.svg" alt="GitHub Streak and Contributions" />
 
 </div>
 

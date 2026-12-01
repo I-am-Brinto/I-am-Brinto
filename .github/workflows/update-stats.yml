@@ -1,0 +1,43 @@
+
+name: Update GitHub Streak & Contributions
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+
+  workflow_dispatch:
+
+  push:
+    paths:
+      - ".github/workflows/update-stats.yml"
+    branches:
+      - main
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Streak and Contribution Stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=i-am-brinto&theme=tokyonight&hide_border=true
+          path: profile/streak.svg
+
+      - name: Commit Updated Stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile/streak.svg
+
+          git diff --cached --quiet && exit 0
+
+          git commit -m "Update GitHub streak and contributions"
+          git push

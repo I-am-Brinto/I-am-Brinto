@@ -66,8 +66,7 @@ My interests extend beyond writing code. I enjoy understanding problems, experim
 
 <br/><br/>
 
-<img width="80%" src="./profile/streak.svg" alt="GitHub Streak, Total Contributions and Longest Streak" />
-
+<img width="80%" src="./profile/streak.svg?v=2" alt="GitHub Streak, Total Contributions and Longest Streak" />
 <br/><br/>
 
 </div>
